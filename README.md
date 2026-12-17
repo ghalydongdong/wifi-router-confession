@@ -1,8 +1,8 @@
 # Wi-Fi Router Confession
 
 [![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
-[![rank](https://make.fun/badge/ghalydongdong/wifi-router-confession/rank.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
-[![reward](https://make.fun/badge/ghalydongdong/wifi-router-confession/reward.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/ghalydongdong/wifi-router-confession/rank.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/ghalydongdong/wifi-router-confession/reward.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
 Every frozen video call had a culprit blinking quietly in the corner.
 The router admits it squeezed the bandwidth and let the neighbours take the blame.
